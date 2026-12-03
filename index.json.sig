@@ -1,1 +1,1 @@
-{"alg": "ed25519", "key": "5839ec4533a28ac1", "sig": "63A5n8zWIqwayPuDr0E6Do0XHOLUViL8GMmCGpYFQwPAFNBSBeryI0W/oPfDy5NWNjXuC+4HRvHInltJTOCwCw=="}
+{"alg": "ed25519", "ctx": "magicmirror-index-v2", "key": "5839ec4533a28ac1", "sig": "SbgJt/iagpxeurMEAEugMYcMXs3u4wJL1lKSzL1YJr960wWWMeY+OsAQ6Jq9W+0wQq2esAhYZ9OCfZw9tVGrAA=="}

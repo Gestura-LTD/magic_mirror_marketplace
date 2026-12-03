@@ -1,6 +1,7 @@
 {
  "blocked": [],
- "generated": "2026-11-22T11:07:43Z",
+ "expires": "2027-01-02T04:48:49Z",
+ "generated": "2026-12-03T04:48:49Z",
  "packages": [
   {
    "id": "io.github.outsidedev.openstringecho",
@@ -47,8 +48,261 @@
     "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.outsidedev.openstringecho/thumb.png"
    },
    "version": "1.0.0"
+  },
+  {
+   "id": "io.github.robertoalonsotrillo.cleanstarts",
+   "manifest": {
+    "ageRange": [
+     6,
+     99
+    ],
+    "artLicense": "CC-BY-4.0",
+    "author": "MagicMirror_MusicLearningCompanion contributors",
+    "description": "Separate notes, each started clean: every start leaves a dot, and the aim is a row of low dots.",
+    "entry": "main.qml",
+    "homepage": "https://github.com/Gestura-LTD/magic_mirror_marketplace",
+    "howTo": "Pick a level, tap start, then play separate notes. Start each one clean, without a crunch or a whistle.",
+    "id": "io.github.robertoalonsotrillo.cleanstarts",
+    "instruments": [
+     "violin"
+    ],
+    "kind": "game",
+    "levels": 6,
+    "license": "MIT",
+    "name": "Clean Starts",
+    "outputs": [
+     "target.noise"
+    ],
+    "permissions": [],
+    "schema": 1,
+    "scoreIds": [
+     "cleanstarts"
+    ],
+    "sdk": 1,
+    "streams": [
+     "sound.tone",
+     "sound.source",
+     "sound.level"
+    ],
+    "techniques": [],
+    "thumb": "thumb.png",
+    "version": "1.0.0"
+   },
+   "sha256": "b4b6e87f1fe606387deab86f4fb54b549a601c54983e071806a01cd46290d774",
+   "sig": "iyTUvoqBMS7zqa1v/hw/+RlZJjWHkjS4uUC6xt1owemp8ifbDsCGcOG1X9HTinN8Az5Q5vYsIUYMVHOc+1V+BQ==",
+   "size": 35496,
+   "source": "https://github.com/Gestura-LTD/magic_mirror_marketplace/releases/download/examples-2026-11-30/io.github.robertoalonsotrillo.cleanstarts-1.0.0.zip",
+   "thumb": {
+    "sha256": "8de1186f746f8e95dc64a70abfb696631847c27c9ef44dc8634339d3935afa50",
+    "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.robertoalonsotrillo.cleanstarts/thumb.png"
+   },
+   "version": "1.0.0"
+  },
+  {
+   "id": "io.github.robertoalonsotrillo.dialit",
+   "manifest": {
+    "ageRange": [
+     6,
+     99
+    ],
+    "artLicense": "CC-BY-4.0",
+    "author": "MagicMirror_MusicLearningCompanion contributors",
+    "description": "Noise as a colour: the glass asks for ordinario, flautando or sul ponticello, and you dial your tone into that band.",
+    "entry": "main.qml",
+    "homepage": "https://github.com/Gestura-LTD/magic_mirror_marketplace",
+    "howTo": "Pick a level, tap start, then bring your tone into the band the glass names and hold it there.",
+    "id": "io.github.robertoalonsotrillo.dialit",
+    "instruments": [
+     "violin"
+    ],
+    "kind": "game",
+    "levels": 4,
+    "license": "MIT",
+    "name": "Dial It In",
+    "outputs": [
+     "target.noise"
+    ],
+    "permissions": [],
+    "schema": 1,
+    "scoreIds": [
+     "dialit"
+    ],
+    "sdk": 1,
+    "streams": [
+     "sound.tone",
+     "sound.signal",
+     "sound.source",
+     "sound.source2"
+    ],
+    "techniques": [],
+    "thumb": "thumb.png",
+    "version": "1.0.0"
+   },
+   "sha256": "3491831f23eca9b3c58e6827624e9a4fbf7d414e32556b014d2b996446455da2",
+   "sig": "DToX/rJq6I/5fmXl+qEMU8tax0TT2M9QhvuLREFGK7oWpFdL9U9iCAMxu1iT7k/6PXehm8TfbnRR6Z7/L9tNDQ==",
+   "size": 33687,
+   "source": "https://github.com/Gestura-LTD/magic_mirror_marketplace/releases/download/examples-2026-11-30/io.github.robertoalonsotrillo.dialit-1.0.0.zip",
+   "thumb": {
+    "sha256": "3e74844c1a509c1a95fd2031f366a3956ad4c56825655dc1fad0342fa517c769",
+    "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.robertoalonsotrillo.dialit/thumb.png"
+   },
+   "version": "1.0.0"
+  },
+  {
+   "id": "io.github.robertoalonsotrillo.evencolour",
+   "manifest": {
+    "ageRange": [
+     6,
+     99
+    ],
+    "artLicense": "CC-BY-4.0",
+    "author": "MagicMirror_MusicLearningCompanion contributors",
+    "description": "A slow scale with every note's colour kept in one band, across string crossings and shifts.",
+    "entry": "main.qml",
+    "homepage": "https://github.com/Gestura-LTD/magic_mirror_marketplace",
+    "howTo": "Pick a level, tap start, then play a slow scale. Keep each note's colour inside the band.",
+    "id": "io.github.robertoalonsotrillo.evencolour",
+    "instruments": [
+     "violin",
+     "viola",
+     "cello"
+    ],
+    "kind": "game",
+    "levels": 4,
+    "license": "MIT",
+    "name": "Even Colour",
+    "outputs": [],
+    "permissions": [],
+    "schema": 1,
+    "scoreIds": [
+     "evencolour"
+    ],
+    "sdk": 1,
+    "streams": [
+     "sound.tone",
+     "sound.pitch",
+     "sound.signal",
+     "sound.source"
+    ],
+    "techniques": [],
+    "thumb": "thumb.png",
+    "version": "1.0.0"
+   },
+   "sha256": "55fb53c99c411d0adca1c6e3423cbb886a324fa7753cf75e29c38aea8baf9b0f",
+   "sig": "AktKJxi8qtnO3fTFZhUZgqC7jdLVt226rvjAkT9j18WWa5NzBYFRqABJQklHL0lOQsU/L+1Sge/NsdrfsSB8Bg==",
+   "size": 33453,
+   "source": "https://github.com/Gestura-LTD/magic_mirror_marketplace/releases/download/examples-2026-11-30/io.github.robertoalonsotrillo.evencolour-1.0.0.zip",
+   "thumb": {
+    "sha256": "61889875ca2d3f884fec4d07a044f8c04c5ab04f9d1863f7cc29c00bed4b204f",
+    "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.robertoalonsotrillo.evencolour/thumb.png"
+   },
+   "version": "1.0.0"
+  },
+  {
+   "id": "io.github.robertoalonsotrillo.glass",
+   "manifest": {
+    "ageRange": [
+     6,
+     99
+    ],
+    "artLicense": "CC-BY-4.0",
+    "author": "MagicMirror_MusicLearningCompanion contributors",
+    "description": "One long bow, kept smooth: the mirror's built-in Glass game with its six levels, now a Marketplace example.",
+    "entry": "main.qml",
+    "homepage": "https://github.com/Gestura-LTD/magic_mirror_marketplace",
+    "howTo": "Pick a level, tap start, then play one long bow. Keep the line smoother than the target for the level's seconds.",
+    "id": "io.github.robertoalonsotrillo.glass",
+    "instruments": [
+     "violin",
+     "viola",
+     "cello"
+    ],
+    "kind": "game",
+    "levels": 6,
+    "license": "MIT",
+    "name": "Glass",
+    "outputs": [
+     "target.noise"
+    ],
+    "permissions": [],
+    "schema": 1,
+    "scoreIds": [
+     "glass"
+    ],
+    "sdk": 1,
+    "streams": [
+     "sound.tone",
+     "sound.signal",
+     "sound.source",
+     "sound.source2",
+     "sound.level"
+    ],
+    "techniques": [],
+    "thumb": "thumb.png",
+    "version": "1.1.0"
+   },
+   "sha256": "2edb39eee0d6448c6711a7f24a7cafd58739273348758689a8d450abb9994b64",
+   "sig": "ELC5XEYAnJqjRo91i1e5TboAKJxzOfOguC0ZmPNzhb1g5YEemDjnznmk9myFDjNqlrYN1Ln6hJf1E52kJSH/CQ==",
+   "size": 44732,
+   "source": "https://github.com/Gestura-LTD/magic_mirror_marketplace/releases/download/examples-2026-11-30/io.github.robertoalonsotrillo.glass-1.1.0.zip",
+   "thumb": {
+    "sha256": "c825322b8566fe47f81f8b77232c2f4fa534e5e2407213fc77c192b210c205a5",
+    "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.robertoalonsotrillo.glass/thumb.png"
+   },
+   "version": "1.1.0"
+  },
+  {
+   "id": "io.github.robertoalonsotrillo.matchcolour",
+   "manifest": {
+    "ageRange": [
+     6,
+     99
+    ],
+    "artLicense": "CC-BY-4.0",
+    "author": "MagicMirror_MusicLearningCompanion contributors",
+    "description": "Bring your tone colour to the target: darker, then brighter than your usual, and hold it there.",
+    "entry": "main.qml",
+    "homepage": "https://github.com/Gestura-LTD/magic_mirror_marketplace",
+    "howTo": "Pick a level, tap start, then play so the big field turns the colour of the band beside it, and hold it.",
+    "id": "io.github.robertoalonsotrillo.matchcolour",
+    "instruments": [
+     "violin",
+     "viola",
+     "cello"
+    ],
+    "kind": "game",
+    "levels": 4,
+    "license": "MIT",
+    "name": "Match the Colour",
+    "outputs": [],
+    "permissions": [],
+    "schema": 1,
+    "scoreIds": [
+     "matchcolour"
+    ],
+    "sdk": 1,
+    "streams": [
+     "sound.tone",
+     "sound.pitch",
+     "sound.signal",
+     "sound.source"
+    ],
+    "techniques": [],
+    "thumb": "thumb.png",
+    "version": "1.0.0"
+   },
+   "sha256": "e53dfd7795c94b24c689e83e389db9a1dfca1036ab3a43011d2cc5c5833e7a29",
+   "sig": "vpgS0MAdGNdTA3qSlPgDflb4Y0p/J5M7l+IV5TgOMmjoNgcq0UI4La7lfG8xP9yKpLCdL0xuAIe/4hsUufpWAA==",
+   "size": 34604,
+   "source": "https://github.com/Gestura-LTD/magic_mirror_marketplace/releases/download/examples-2026-11-30/io.github.robertoalonsotrillo.matchcolour-1.0.0.zip",
+   "thumb": {
+    "sha256": "da4ffdc5aee5a2075dd0f4b0f79908772c5c50386745dea0a635d94be6581089",
+    "url": "https://raw.githubusercontent.com/Gestura-LTD/magic_mirror_marketplace/main/packages/io.github.robertoalonsotrillo.matchcolour/thumb.png"
+   },
+   "version": "1.0.0"
   }
  ],
- "schema": 1,
- "serial": 2
+ "root": 0,
+ "schema": 2,
+ "serial": 3
 }
