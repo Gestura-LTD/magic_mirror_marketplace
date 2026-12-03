@@ -8,7 +8,11 @@
   "signingKey": "held by the group",
   "note": "The one place for these names (Ryan, 10 Nov 2026). The SDK is published inside the Marketplace repository, in its sdk/ folder (Ryan, 23 Nov 2026): sdkRepo = indexRepo = magic_mirror_marketplace, sdkPath = sdk. ourPackages = the group's own packages: no coral community frame on the Marketplace (mockup A). mirror_qt/market.py reads this file (sdkUrl / indexUrl / the tiles' `ours`).",
   "ourPackages": [
-    "io.github.robertoalonsotrillo.glass"
+    "io.github.robertoalonsotrillo.glass",
+    "io.github.robertoalonsotrillo.cleanstarts",
+    "io.github.robertoalonsotrillo.dialit",
+    "io.github.robertoalonsotrillo.matchcolour",
+    "io.github.robertoalonsotrillo.evencolour"
   ],
   "marketplace": {
     "repo": "Gestura-LTD/magic_mirror_marketplace",
